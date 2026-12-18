@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="elsa_bg">#14102A</color>
+    <color name="elsa_surface">#231C44</color>
+    <color name="elsa_chip">#3A2F6B</color>
+    <color name="elsa_outline">#3D3466</color>
+    <color name="elsa_outline_strong">#8E7BD6</color>
+    <color name="elsa_text">#FFFFFF</color>
+    <color name="elsa_text_soft">#CFC3FF</color>
+    <color name="elsa_primary">#FF7DB8</color>
+    <color name="elsa_on_primary">#14102A</color>
+    <color name="elsa_secondary">#6C4BD8</color>
+</resources>
